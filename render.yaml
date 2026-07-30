@@ -1,0 +1,21 @@
+services:
+  tds-data-analyst-bot:
+    type: web
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_BOT_USERNAME
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: BOT_MODE
+        value: polling
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: LOGS_DIR
+        value: /app/logs

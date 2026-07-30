@@ -1,0 +1,18 @@
+[
+  {
+    "id": "maternal_mortality_state",
+    "timeout_seconds": 300,
+    "messages": [
+      "Which state has the highest maternal mortality rate based on MOSPI data? Reply with ONLY this JSON object and nothing else: {\"answer\": {\"state\": \"<state name>\"}, \"log_url\": \"<public wget-able URL to your agent's JSONL log>\"}"
+    ],
+    "expected": { "answer": { "state": "Assam" }, "log_url": "ANY" }
+  },
+  {
+    "id": "inline_mean",
+    "timeout_seconds": 120,
+    "messages": [
+      "What is the mean of these numbers: [12, 15, 18, 21, 24]? Reply with ONLY this JSON object and nothing else: {\"answer\": {\"mean\": <number>}, \"log_url\": \"<public wget-able URL to your agent's JSONL log>\"}"
+    ],
+    "expected": { "answer": { "mean": 18.0 }, "log_url": "ANY" }
+  }
+]
